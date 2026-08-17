@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wednaison — Chaussures d'Exception</title>
+  <meta name="description" content="Wednaison — Découvrez notre collection exclusive de chaussures de luxe. Élégance, confort et style pour chaque occasion." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👟</text></svg>" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">Wed<span>naison</span></a>
+    <ul class="nav-links">
+      <li><a href="#categories">Catégories</a></li>
+      <li><a href="#produits">Produits</a></li>
+      <li><a href="#avis">Avis</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="btn-cart" id="cart-btn" onclick="openCart()">
+        🛒 Panier
+        <span class="cart-count" id="cart-count">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="accueil">
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">Nouvelle Collection 2026</div>
+      <h1>Chaussures<br><em>d'Exception</em><br>pour vous</h1>
+      <p>Découvrez l'art de la chaussure de luxe. Chaque paire est une œuvre d'art alliant confort incomparable et élégance intemporelle.</p>
+      <div class="hero-actions">
+        <a href="#produits" class="btn-primary">Découvrir la collection →</a>
+        <a href="#categories" class="btn-secondary">Nos catégories</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="hero-image-wrapper">
+        <div class="hero-shoe-card">
+          <span class="hero-shoe-emoji">👠</span>
+        </div>
+        <div class="hero-floating-tag tag-1">
+          <span class="tag-dot"></span>
+          Livraison gratuite dès 150€
+        </div>
+        <div class="hero-floating-tag tag-2">
+          <span class="tag-dot"></span>
+          Retours gratuits 30 jours
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== STATS ==================== -->
+  <div class="stats">
+    <div class="stat-item">
+      <span class="stat-number" data-target="12000" data-suffix="+">0</span>
+      <span class="stat-label">Clients Satisfaits</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number" data-target="350" data-suffix="+">0</span>
+      <span class="stat-label">Modèles Disponibles</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number" data-target="4.9" data-suffix="★">0</span>
+      <span class="stat-label">Note Moyenne</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-number" data-target="8" data-suffix=" ans">0</span>
+      <span class="stat-label">D'Expertise</span>
+    </div>
+  </div>
+
+  <!-- ==================== CATEGORIES ==================== -->
+  <section class="categories" id="categories">
+    <div class="section-header">
+      <span class="section-tag">✦ Explorer</span>
+      <h2 class="section-title">Nos <em>Catégories</em></h2>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card cat-1" onclick="scrollToProducts('elegance')">
+        <div class="category-bg">
+          <span class="category-emoji">👞</span>
+        </div>
+        <div class="category-info">
+          <h3>Élégance</h3>
+          <p>Pour chaque grande occasion</p>
+        </div>
+      </div>
+      <div class="category-card cat-2" onclick="scrollToProducts('sport')">
+        <div class="category-bg">
+          <span class="category-emoji">👟</span>
+        </div>
+        <div class="category-info">
+          <h3>Sport & Lifestyle</h3>
+          <p>Confort & performance au quotidien</p>
+        </div>
+      </div>
+      <div class="category-card cat-3" onclick="scrollToProducts('casual')">
+        <div class="category-bg">
+          <span class="category-emoji">🥿</span>
+        </div>
+        <div class="category-info">
+          <h3>Casual Chic</h3>
+          <p>Style décontracté et moderne</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUITS ==================== -->
+  <section class="products" id="produits">
+    <div class="section-header">
+      <span class="section-tag">✦ Collection</span>
+      <h2 class="section-title">Nos <em>Bestsellers</em></h2>
+    </div>
+
+    <div class="products-filter">
+      <button class="filter-btn active" data-filter="all">Tous</button>
+      <button class="filter-btn" data-filter="elegance">Élégance</button>
+      <button class="filter-btn" data-filter="sport">Sport</button>
+      <button class="filter-btn" data-filter="casual">Casual</button>
+    </div>
+
+    <div class="products-grid" id="products-grid">
+      <!-- Généré par JavaScript -->
+    </div>
+  </section>
+
+  <!-- ==================== PROMO BANNER ==================== -->
+  <div class="promo-banner">
+    <div class="promo-text">
+      <h2>Économisez <em>20%</em> sur<br>votre première commande</h2>
+      <p>Utilisez le code promo ci-dessous lors de votre commande et profitez de notre offre de bienvenue exclusive.</p>
+    </div>
+    <div class="promo-code">
+      <div class="code-box">WED20</div>
+      <p>Code valable jusqu'au 31 décembre 2026</p>
+      <a href="#produits" class="btn-promo">J'en profite →</a>
+    </div>
+  </div>
+
+  <!-- ==================== TÉMOIGNAGES ==================== -->
+  <section class="testimonials" id="avis">
+    <div class="section-header">
+      <span class="section-tag">✦ Avis Clients</span>
+      <h2 class="section-title">Ce qu'ils <em>disent</em></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          "Des chaussures d'une qualité exceptionnelle ! Le cuir est somptueux et le confort est incroyable dès le premier port. Je recommande vivement Wednaison."
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:#fef3e2">👩</div>
+          <div>
+            <div class="author-name">Sophie Martin</div>
+            <div class="author-title">Cliente fidèle depuis 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          "J'ai commandé une paire de boots pour l'hiver et je suis absolument conquis. La livraison était rapide et l'emballage très soigné. Parfait !"
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:#e8f4e8">👨</div>
+          <div>
+            <div class="author-name">Thomas Dubois</div>
+            <div class="author-title">Acheteur vérifié</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">
+          "Le service client est exceptionnel. Ils m'ont aidé à trouver la taille parfaite et le retour a été facilité. Je suis désormais cliente exclusive !"
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background:#f0e8f4">👩</div>
+          <div>
+            <div class="author-name">Camille Leclerc</div>
+            <div class="author-title">Cliente VIP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NEWSLETTER ==================== -->
+  <section class="newsletter" id="contact">
+    <div class="newsletter-inner">
+      <h2>Restez dans la <em style="font-style:italic; color:var(--brown-light)">tendance</em></h2>
+      <p>Inscrivez-vous à notre newsletter et recevez en avant-première nos nouvelles collections, offres exclusives et conseils mode.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" placeholder="Votre adresse email" required id="newsletter-email" />
+        <button type="submit" class="btn-primary">S'inscrire →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">Wed<span>naison</span></a>
+        <p>Wednaison est la référence en matière de chaussures de luxe accessibles. Chaque paire raconte une histoire d'élégance et de savoir-faire.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="Facebook">👥</a>
+          <a href="#" class="social-link" aria-label="TikTok">🎵</a>
+          <a href="#" class="social-link" aria-label="Pinterest">📌</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#categories">Catégories</a></li>
+          <li><a href="#produits">Produits</a></li>
+          <li><a href="#avis">Avis Clients</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Service Client</h4>
+        <ul>
+          <li><a href="#">Livraison & Retours</a></li>
+          <li><a href="#">Guide des tailles</a></li>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Nous contacter</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>À propos</h4>
+        <ul>
+          <li><a href="#">Notre histoire</a></li>
+          <li><a href="#">Durabilité</a></li>
+          <li><a href="#">Presse</a></li>
+          <li><a href="#">CGV & Confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Wednaison. Tous droits réservés.</p>
+      <div class="payment-icons">
+        <span class="pay-icon">VISA</span>
+        <span class="pay-icon">MC</span>
+        <span class="pay-icon">PayPal</span>
+        <span class="pay-icon">Apple Pay</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PANIER PANEL ==================== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <div class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+      <h3>🛒 Mon Panier</h3>
+      <button class="cart-close" onclick="closeCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Items insérés par JS -->
+    </div>
+    <div class="cart-empty" id="cart-empty">
+      <span>🛒</span>
+      <p>Votre panier est vide</p>
+      <a href="#produits" class="btn-primary" onclick="closeCart()" style="font-size:0.85rem; padding:0.7rem 1.4rem">Voir les produits</a>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cart-total-price">0€</span>
+      </div>
+      <button class="btn-checkout" onclick="checkout()">Commander maintenant →</button>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL TAILLE ==================== -->
+  <div class="modal-overlay" id="modal-overlay" onclick="if(event.target===this) closeModal()">
+    <div class="modal">
+      <div style="text-align:center; font-size:4rem; margin-bottom:1rem" id="modal-product-emoji">👟</div>
+      <h2 id="modal-product-name">Nom du produit</h2>
+      <p>Catégorie : <span id="modal-product-cat"></span> — <strong id="modal-product-price"></strong></p>
+      <p style="margin-bottom:1rem; color:var(--text-muted); font-size:0.88rem">Choisissez votre taille :</p>
+      <div class="size-grid">
+        <button class="size-btn" onclick="selectSize(36)">36</button>
+        <button class="size-btn" onclick="selectSize(37)">37</button>
+        <button class="size-btn" onclick="selectSize(38)">38</button>
+        <button class="size-btn" onclick="selectSize(39)">39</button>
+        <button class="size-btn" onclick="selectSize(40)">40</button>
+        <button class="size-btn" onclick="selectSize(41)">41</button>
+        <button class="size-btn" onclick="selectSize(42)">42</button>
+        <button class="size-btn" onclick="selectSize(43)">43</button>
+        <button class="size-btn" onclick="selectSize(44)">44</button>
+        <button class="size-btn" onclick="selectSize(45)">45</button>
+      </div>
+      <div class="modal-actions">
+        <button class="btn-cancel" onclick="closeModal()">Annuler</button>
+        <button class="btn-confirm" onclick="confirmAddToCart()">🛒 Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST ==================== -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✦</span>
+    <span class="toast-message"></span>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Helper pour les catégories
+    function scrollToProducts(category) {
+      document.getElementById('produits').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => {
+        const btn = document.querySelector(`.filter-btn[data-filter="${category}"]`);
+        if (btn) btn.click();
+      }, 500);
+    }
+  </script>
+</body>
+</html>
